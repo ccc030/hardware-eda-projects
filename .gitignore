@@ -1,0 +1,4 @@
+corner_stitching
+*.o
+*.log
+.DS_Store
